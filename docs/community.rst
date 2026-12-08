@@ -46,6 +46,11 @@ Test/Software Abstraction Layers
         - `Matthew Ballance <https://github.com/mballance>`_
         - Generate PSS (Portable test and Stimulus Standard)
 
+    *   - `PeakRDL-pybind11 <https://github.com/arnavsacheti/PeakRDL-pybind11>`_
+        - `Arnav Sacheti <https://github.com/arnavsacheti>`_
+        - Generate Python bindings (pybind11) for driving hardware registers
+          from a REPL or test, with a build-free backend for very large register maps
+
     *   - `PeakRDL-python <https://peakrdl-python.readthedocs.io>`_
         - `Keith Brady <https://github.com/krcb197>`_
         - Generate a Python Hardware Abstraction Layer
